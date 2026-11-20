@@ -577,11 +577,13 @@ p:last-child {
 }
 
 /* Responsive mobile */
-@media (max-width: 780px) {
-  .pillars-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
+@media (max-width: 768px) {
+  h1,
+  .hero-title {
+    font-size: clamp(1.5rem, 6.2vw, 2.2rem);
+    line-height: 1.2;
   }
+}
 
   .pillar + .pillar {
     border-left: none;
