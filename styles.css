@@ -1,0 +1,614 @@
+:root {
+  /* Palette Eau & Sable */
+  --sable-fond: #f6f2eb;        /* Fond principal clair */
+  --sable-doux: #eee4d6;        /* Bandeau sable adouci */
+  --sable-dore: #cfa97c;        /* Accent sable chaud */
+  --eau-claire: #cde2e3;        /* Bloc eau douce */
+  --eau-moyenne: #86b3b5;       /* Surlignage eau douce */
+  --eau-profonde: #4c787b;      /* Boutons & repères principaux */
+  --eau-foncee: #385a5d;        /* Survol bouton */
+  --bleu-encadre: #365c60;      /* Encadré bleu plus soutenu pour contraste */
+  --titre-doux: #445a5d;        /* Couleur des titres adoucie */
+  --texte-principal: #2b3334;   /* Texte lisible & doux */
+  --texte-secondaire: #526163;  /* Texte secondaire */
+  --blanc-casse: #fbf9f6;       /* Surlignage texte sur image */
+
+  /* Typographies sans-serif */
+  --font-title: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --container-max: 1060px;
+  --narrow-max: 720px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--texte-principal);
+  background-color: var(--sable-fond);
+  -webkit-font-smoothing: antialiased;
+}
+
+section[id] {
+  scroll-margin-top: 3.4rem;
+}
+
+.container {
+  width: min(100% - 3rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.narrow {
+  max-width: var(--narrow-max);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* 1. Menu fixe en haut au défilement */
+.top-nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(238, 228, 214, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(76, 120, 123, 0.14);
+  padding-block: 0.65rem;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--texte-secondaire);
+  transition: color 0.2s ease;
+}
+
+.nav-list a:hover {
+  color: var(--texte-principal);
+}
+
+/* En-tête éditorial centré */
+.site-header {
+  background-color: var(--blanc-casse);
+}
+
+.brand-bar {
+  text-align: center;
+  padding-block: 1.75rem 1.6rem;
+}
+
+.brand {
+  font-family: var(--font-title);
+  font-size: clamp(1.7rem, 3.2vw, 2.2rem);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--titre-doux);
+  letter-spacing: -0.01em;
+}
+
+.brand-highlight {
+  display: inline;
+}
+
+.brand-highlight.has-highlight {
+  background: linear-gradient(transparent 62%, rgba(134, 179, 181, 0.42) 62%);
+  padding-inline: 0.35rem;
+}
+
+.brand-sub {
+  margin: 0.4rem 0 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--texte-secondaire);
+}
+
+/* 2. Bannière image + texte surligné dans le haut */
+.hero-banner {
+  background-image: url("assets/aquarelle-top.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: clamp(270px, 34vw, 350px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: clamp(3.5rem, 6.5vw, 5rem);
+  padding-bottom: 2.25rem;
+}
+
+.hero-banner-inner {
+  text-align: center;
+}
+
+.hero-banner h1 {
+  font-family: var(--font-title);
+  font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.01em;
+  margin: 0 0 1.4rem;
+  color: var(--titre-doux);
+}
+
+.text-highlight {
+  display: inline;
+  background-color: var(--blanc-casse);
+  padding: 0.28rem 0.95rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  box-shadow: 0 4px 18px rgba(43, 51, 52, 0.06);
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+}
+
+/* 3. Bandeau couleur sable 01 / 02 / 03 */
+.pillars-band {
+  background-color: var(--sable-doux);
+  padding-block: 3.5rem;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.pillar {
+  text-align: center;
+  padding-inline: 1.75rem;
+}
+
+.pillar + .pillar {
+  border-left: 1px solid rgba(76, 120, 123, 0.22);
+}
+
+.pillar-num {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--eau-profonde);
+  margin-bottom: 0.35rem;
+}
+
+.pillar h3 {
+  font-family: var(--font-title);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--eau-profonde);
+  margin: 0 0 0.6rem;
+}
+
+.pillar p {
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+  margin: 0;
+}
+
+/* 4. Sections claires & sable */
+.section-light {
+  background-color: var(--blanc-casse);
+  padding-block: clamp(3.5rem, 6.5vw, 5rem);
+}
+
+.section-sable-band {
+  background-color: var(--sable-doux);
+  padding-block: clamp(3.5rem, 6.5vw, 5rem);
+}
+
+/* Encadré bleu plus soutenu : Qui je suis avec photo à gauche */
+.section-dark-blue {
+  background-color: var(--bleu-encadre);
+  color: #f4f8f8;
+  padding-block: clamp(3.75rem, 7vw, 5.25rem);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 340px) 1fr;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: center;
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.about-photo-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 14px 32px rgba(22, 40, 42, 0.22);
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.about-content {
+  text-align: left;
+}
+
+.eyebrow {
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--eau-profonde);
+  margin: 0 0 0.75rem;
+}
+
+.eyebrow-light {
+  color: var(--eau-claire);
+}
+
+h2 {
+  font-family: var(--font-title);
+  font-size: clamp(1.7rem, 3.1vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--titre-doux);
+  margin: 0 0 1.25rem;
+}
+
+.title-light {
+  color: #ffffff;
+}
+
+.bio-text {
+  color: rgba(244, 248, 248, 0.92);
+}
+
+.word-underline {
+  background: linear-gradient(transparent 66%, rgba(207, 169, 124, 0.45) 66%);
+  padding-inline: 0.2rem;
+}
+
+.word-underline-light {
+  background: linear-gradient(transparent 66%, rgba(251, 249, 246, 0.85) 66%);
+  padding-inline: 0.2rem;
+}
+
+.word-underline-eau {
+  background: linear-gradient(transparent 66%, rgba(134, 179, 181, 0.45) 66%);
+  padding-inline: 0.2rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1.1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.section-intro {
+  color: var(--texte-secondaire);
+  margin-bottom: 2rem;
+}
+
+/* 5. Blocs bicolores pleine largeur */
+.split-blocks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.split-panel {
+  padding: clamp(3.5rem, 7vw, 5.25rem) clamp(2rem, 5vw, 4.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.panel-content {
+  max-width: 440px;
+}
+
+.panel-eau {
+  background-color: var(--eau-claire);
+}
+
+.panel-sable {
+  background-color: var(--sable-doux);
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--texte-principal);
+  border-bottom: 1px solid var(--eau-profonde);
+  padding-bottom: 0.2rem;
+  transition: opacity 0.2s ease;
+}
+
+.text-link:hover {
+  opacity: 0.7;
+}
+
+/* Dates des groupes de constellations */
+.dates-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.date-item {
+  background-color: var(--sable-fond);
+  border: 1px solid rgba(76, 120, 123, 0.2);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.date-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--eau-profonde);
+  font-weight: 500;
+}
+
+.dates-note {
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+}
+
+/* Tableau lieux & horaires */
+.table-wrap {
+  overflow-x: auto;
+  background-color: var(--blanc-casse);
+  border: 1px solid rgba(76, 120, 123, 0.2);
+  border-radius: 14px;
+  margin-bottom: 2rem;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 0.95rem 1.15rem;
+  border-bottom: 1px solid rgba(76, 120, 123, 0.14);
+  vertical-align: top;
+}
+
+.schedule-table th {
+  font-family: var(--font-title);
+  font-weight: 600;
+  color: var(--titre-doux);
+  background-color: rgba(205, 226, 227, 0.35);
+}
+
+.schedule-table tr:last-child td {
+  border-bottom: none;
+}
+
+.schedule-table td span {
+  font-size: 0.84rem;
+  color: var(--texte-secondaire);
+}
+
+/* Boutons */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.65rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease;
+}
+
+.btn-primary {
+  background-color: var(--eau-profonde);
+  color: var(--blanc-casse);
+}
+
+.btn-primary:hover {
+  background-color: var(--eau-foncee);
+}
+
+/* Zone Cal.com */
+.cal-box {
+  background-color: var(--blanc-casse);
+  border: 1px solid rgba(76, 120, 123, 0.2);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+/* Widget Instagram automatique (SociableKIT) */
+.ig-widget-wrap {
+  max-width: 960px;
+  margin: 0 auto 2rem;
+}
+
+.ig-widget-wrap .sk-instagram-feed {
+  width: 100%;
+}
+
+.ig-cta {
+  display: flex;
+  justify-content: center;
+}
+
+/* Liste Être / Vivre / Faire dans la section Approche */
+.approach-pillars {
+  list-style: none;
+  margin: 1.25rem auto 1.35rem;
+  padding: 0;
+  max-width: 600px;
+  text-align: left;
+}
+
+.approach-pillars li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.approach-pillars li:last-child {
+  margin-bottom: 0;
+}
+
+.approach-pillars li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--eau-profonde);
+}
+
+/* Pied de page avec rappel d'aquarelle et fondu vers le haut */
+.site-footer {
+  position: relative;
+  background-image:
+    linear-gradient(
+      to bottom,
+      var(--blanc-casse) 0%,
+      rgba(251, 249, 246, 0.35) 30%,
+      rgba(251, 249, 246, 0) 55%
+    ),
+    url("assets/aquarelle-top.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 220px;
+  padding-top: 5.5rem;
+  padding-bottom: 2.5rem;
+  display: flex;
+  align-items: flex-end;
+  font-size: 0.85rem;
+  color: var(--texte-principal);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background-color: rgba(251, 249, 246, 0.88);
+  padding: 0.65rem 1.1rem;
+  border-radius: 12px;
+}
+
+.site-footer a {
+  color: var(--texte-secondaire);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--texte-principal);
+}
+
+/* Bouton WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 30;
+  background-color: var(--blanc-casse);
+  color: var(--texte-principal);
+  border: 1px solid rgba(76, 120, 123, 0.32);
+  padding: 0.72rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 10px 28px rgba(56, 90, 93, 0.12);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-2px);
+  border-color: var(--eau-profonde);
+}
+
+/* Responsive mobile */
+@media (max-width: 780px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .pillar + .pillar {
+    border-left: none;
+    border-top: 1px solid rgba(76, 120, 123, 0.2);
+    padding-top: 2rem;
+  }
+
+  .split-blocks {
+    grid-template-columns: 1fr;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-photo-wrap {
+    max-width: 280px;
+    margin-inline: auto;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .nav-list {
+    gap: 1rem;
+    font-size: 0.7rem;
+  }
+}
