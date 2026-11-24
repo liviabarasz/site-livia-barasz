@@ -7,7 +7,7 @@ if (yearEl) {
 // Bouton WhatsApp
 const whatsappBtn = document.getElementById("whatsapp-btn");
 if (whatsappBtn) {
-  const phone = "33781688687";
+  const phone = "33671674996";
   const text = encodeURIComponent(
     "Bonjour, j'ai découvert votre site et j'aimerais échanger au sujet d'un accompagnement."
   );

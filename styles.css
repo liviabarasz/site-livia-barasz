@@ -553,6 +553,22 @@ p:last-child {
   color: var(--texte-principal);
 }
 
+/* Visuel + bouton Prendre rendez-vous sous Être / Vivre / Faire */
+.approach-cta-media {
+  max-width: 460px;
+  margin: 0 auto 1.5rem;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(43, 51, 52, 0.08);
+}
+
+.approach-cta-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
 /* Bouton WhatsApp */
 .whatsapp-float {
   position: fixed;
@@ -574,6 +590,60 @@ p:last-child {
 .whatsapp-float:hover {
   transform: translateY(-2px);
   border-color: var(--eau-profonde);
+}
+
+/* Section Contact */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.contact-card {
+  background-color: var(--blanc-casse);
+  border: 1px solid rgba(76, 120, 123, 0.2);
+  border-radius: 14px;
+  padding: 1.35rem 1.5rem;
+}
+
+.contact-card h3 {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--eau-profonde);
+  margin: 0 0 0.5rem;
+}
+
+.contact-card p {
+  margin-bottom: 0.35rem;
+  font-size: 0.94rem;
+}
+
+.contact-link {
+  color: var(--texte-principal);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(76, 120, 123, 0.4);
+  padding-bottom: 0.1rem;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--eau-profonde);
+  border-color: var(--eau-profonde);
+}
+
+.contact-note {
+  font-size: 0.84rem !important;
+  color: var(--texte-secondaire);
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 680px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Responsive mobile */
