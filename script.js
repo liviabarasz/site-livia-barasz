@@ -21,6 +21,15 @@ if (window.Cal && window.Cal.ns && window.Cal.ns.seance) {
     calLink: "livia-barasz",
     layout: "month_view"
   });
+
+  window.Cal.ns.seance("ui", {
+    styles: { branding: { brandColor: "#4c787b" } },
+    hideEventTypeDetails: false,
+    layout: "month_view"
+  });
+}
+
+// Menu burger (version mobile)
 document.addEventListener("DOMContentLoaded", () => {
   const burgerBtn = document.querySelector(".nav-burger");
   const navList = document.getElementById("nav-menu-list");
@@ -64,9 +73,3 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
-  window.Cal.ns.seance("ui", {
-    styles: { branding: { brandColor: "#4c787b" } },
-    hideEventTypeDetails: false,
-    layout: "month_view"
-  });
-}
