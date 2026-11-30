@@ -52,52 +52,40 @@
 </head>
 <body>
   <!-- Menu fixe en haut au défilement -->
-  <nav aria-label="Navigation principale" class="top-nav-bar">
-    <div class="container">
-      <ul class="nav-list">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="#top" class="nav-brand">Livia Barasz</a>
+
+      <button
+        type="button"
+        class="nav-burger"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="nav-menu-list"
+      >
+        <span class="burger-line" aria-hidden="true"></span>
+        <span class="burger-line" aria-hidden="true"></span>
+        <span class="burger-line" aria-hidden="true"></span>
+      </button>
+
+      <ul id="nav-menu-list" class="nav-list">
         <li><a href="#approche">Approche</a></li>
         <li><a href="#pratiques">Accompagnements</a></li>
         <li><a href="#qui-je-suis">Qui je suis</a></li>
         <li><a href="#constellations-groupes">Groupes</a></li>
         <li><a href="#reservation">Rendez-vous</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-    </div>
-    <header class="site-header">
-  <nav class="site-nav" aria-label="Navigation principale">
-    <a href="#top" class="nav-brand">Livia Barasz</a>
-
-    <button
-      type="button"
-      class="nav-burger"
-      aria-label="Ouvrir le menu"
-      aria-expanded="false"
-      aria-controls="nav-menu-list"
-    >
-      <span class="burger-line" aria-hidden="true"></span>
-      <span class="burger-line" aria-hidden="true"></span>
-      <span class="burger-line" aria-hidden="true"></span>
-    </button>
-
-    <ul id="nav-menu-list" class="nav-list">
-      <li><a href="#approche">Approche</a></li>
-      <li><a href="#qui-je-suis">Qui je suis</a></li>
-      <li><a href="#constellations">Constellations</a></li>
-      <li><a href="#reservation">Réservation</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-</header>
-  </nav>
+    </nav>
+  </header>
 
   <!-- En-tête éditorial centré -->
-  <header class="site-header" id="top">
-    <div class="brand-bar">
-      <div class="container">
-        <a href="#top" class="brand"><span class="brand-highlight has-highlight">Livia Barasz</span></a>
-        <p class="brand-sub">Pacifier le passé, honorer le présent et renouer avec sa joie d'être et de vivre.</p>
-      </div>
+  <div class="brand-bar" id="top">
+    <div class="container">
+      <a href="#top" class="brand"><span class="brand-highlight has-highlight">Livia Barasz</span></a>
+      <p class="brand-sub">Pacifier le passé, honorer le présent et renouer avec sa joie d'être et de vivre.</p>
     </div>
-  </header>
+  </div>
 
   <main>
     <!-- Bannière aquarelle avec texte centré surligné -->
@@ -150,7 +138,7 @@
       </div>
     </section>
 
-<!-- 3. Image + bouton Prendre rendez-vous après Être / Vivre / Faire -->
+    <!-- 3. Image + bouton Prendre rendez-vous après Être / Vivre / Faire -->
     <section class="section-light approach-closing">
       <div class="container narrow text-center">
         <div class="approach-cta-media">
@@ -180,195 +168,4 @@
             <strong>En pack :</strong> un accompagnement suivi sur plusieurs séances pour inscrire le changement dans la durée, libérer ton élan et ancrer une posture plus souveraine dans tes projets et dans ta vie.
           </p>
           <p>
-            <strong>En duo (couples, parent-enfant, partenaires) :</strong> un espace tiers pour apaiser les tensions relationnelles, clarifier les besoins de chacun et retrouver une circulation plus juste dans le lien.
-          </p>
-          <a href="#reservation" class="text-link">Réserver une séance ou un échange →</a>
-        </div>
-      </div>
-
-      <div class="split-panel panel-sable">
-        <div class="panel-content">
-          <p class="eyebrow">Approche phénoménologique</p>
-          <h2>Constellations <span class="word-underline-eau">familiales &amp; systémiques</span></h2>
-          <p>
-            Identifier la source d'un blocage ou d'une gêne et te libérer d'un schéma répétitif ou d'une loyauté inconsciente.
-          </p>
-          <p>
-            <strong>En individuel ou en binôme</strong> (couple, parent-enfant, fratrie, partenaires) :
-          </p>
-          <p>
-            Lors d'une séance nous mettons en lumière la dynamique inconsciente d'une situation (relationnelle, émotionnelle, physique ou mentale) afin de remettre à sa place ce qui venait bloquer un élan.
-          </p>
-          <p>
-            <strong>En groupe :</strong> une mise en lumière collective des liens et loyautés invisibles afin de replacer chacun à sa juste place et d’alléger ce qui ne t’appartient pas.
-          </p>
-          <a href="#constellations-groupes" class="text-link">Voir les prochains groupes →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Encadré bleu plus soutenu : Qui je suis avec photo à gauche -->
-    <section id="qui-je-suis" class="section-dark-blue">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-photo-wrap">
-            <img
-              src="assets/portrait-livia.jpg"
-              alt="Livia Barasz"
-              class="about-photo"
-            />
-          </div>
-
-          <div class="about-content">
-            <p class="eyebrow eyebrow-light">Qui je suis</p>
-            <h2 class="title-light">Livia Barasz</h2>
-            <p class="bio-text">
-              Coach transformationnelle depuis 2016 et praticienne en Constellations familiales et systémiques, <strong>je facilite des processus individuels et collectifs de transformation, de guérison et de réappropriation de son pouvoir personnel, avec beaucoup d'amour, de sérieux, de connexion et de confiance.</strong>
-            </p>
-            <p class="bio-text">
-              <strong>Ma grande motivation :</strong> Que chaque être puisse se reconnecter à son authenticité et à sa source, libres des attentes et des pressions externes. À partir de cet endroit authentique et intègre il devient possible de faire de la place à ses aspirations, à sa joie de vivre, à des relations plus saines et, avant tout, à la liberté d’être pleinement qui l'on est.
-            </p>
-            <p class="bio-text">
-              Je suis moi-même passée par ce chemin, année après année, depuis l'enfance, et me suis (re)construite grâce aux différentes approches ainsi qu'à l'école de la vie et des relations, qui continuent de m'initier jour après jour. <strong>Je vois tout ce cheminement comme un cadeau</strong>, comme une mission de vie, pour moi-même, pour ma lignée et pour toutes celles et ceux qui se sentent appelé·es. 
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Prochains groupes de constellations -->
-    <section id="constellations-groupes" class="section-light">
-      <div class="container narrow text-center">
-        <p class="eyebrow">Ateliers collectifs</p>
-        <h2>Prochains groupes de <span class="word-underline">constellations</span></h2>
-        <p class="section-intro">
-          Des journées ou demi-journées en petit groupe pour explorer les dynamiques systémiques, que tu viennes avec ta propre constellation ou comme participant·e / représentant·e.
-        </p>
-
-        <div class="dates-list">
-          <div class="date-item">
-            <span class="date-label">Prochaine session à venir</span>
-            <strong>Date à compléter</strong> — <span>Lieu : À préciser (Drôme provençale)</span>
-          </div>
-          <div class="date-item">
-            <span class="date-label">Session suivante</span>
-            <strong>Date à compléter</strong> — <span>Lieu : À préciser (Drôme provençale)</span>
-          </div>
-          <div class="date-item">
-            <span class="date-label">Session d’hiver / printemps</span>
-            <strong>Date à compléter</strong> — <span>Lieu : À préciser (Drôme provençale)</span>
-          </div>
-        </div>
-
-        <p class="dates-note">
-          Les places sont limitées pour préserver la qualité du cadre. Tu peux me contacter par WhatsApp ou via le calendrier pour être informé·e ou réserver ta place.
-        </p>
-      </div>
-    </section>
-
-    <!-- Lieux, horaires & Réservation Cal.com -->
-    <section id="reservation" class="section-sable-band">
-      <div class="container narrow">
-        <div class="text-center">
-          <p class="eyebrow">Lieux, horaires &amp; rendez-vous</p>
-          <h2>Où et quand me <span class="word-underline-eau">rencontrer</span></h2>
-          <p class="section-intro">
-            Je te reçois en présentiel <strong>à La Bégude-de-Mazenc au Pôle Santé</strong>, au <strong>Poët-Laval</strong>, ainsi qu’<strong>en visio</strong>.
-          </p>
-          <p>
-          </p>
-        </div>
-
-        <div class="cal-box">
-          <div id="my-cal-inline" style="width:100%;min-height:560px;overflow:auto;"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Lien Instagram & flux automatique -->
-    <section id="instagram" class="section-light">
-      <div class="container text-center">
-        <p class="eyebrow">Réseaux &amp; actualités</p>
-        <h2>Sur <span class="word-underline">Instagram</span></h2>
-        <p class="section-intro narrow" style="margin-inline: auto;">
-          Retrouve mes partages, réflexions et dates de rencontres sur <strong>@liviabarasz.coach</strong>.
-        </p>
-
-        <div class="ig-widget-wrap">
-          <div class="sk-instagram-feed" data-embed-id="25731031"></div>
-          <script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
-        </div>
-      </div>
-    </section>
-
-<!-- Section Contact -->
-    <section id="contact" class="section-sable-band">
-      <div class="container narrow text-center">
-        <p class="eyebrow">Contact</p>
-        <h2>Échanger ou prendre <span class="word-underline-eau">contact</span></h2>
-        <p class="section-intro">
-          Une question sur un accompagnement, un atelier de constellations ou une séance ? N’hésite pas à me contacter directement.
-        </p>
-
-        <div class="contact-grid">
-          <div class="contact-card">
-            <h3>Téléphone &amp; WhatsApp</h3>
-            <p><a href="tel:+33671674996" class="contact-link">06 71 67 49 96</a></p>
-            <p class="contact-note">Appel, SMS ou message WhatsApp</p>
-          </div>
-
-          <div class="contact-card">
-            <h3>E-mail</h3>
-            <p><a href="mailto:livia.barasz@gmail.com" class="contact-link">livia.barasz@gmail.com</a></p>
-            <p class="contact-note">Réponse sous 24 à 48h</p>
-          </div>
-
-          <div class="contact-card">
-            <h3>Lieux de consultation</h3>
-            <p><strong>Pôle Santé</strong> — La Bégude-de-Mazenc</p>
-            <p><strong>La Sunyata</strong> — Le Poët-Laval</p>
-            <p class="contact-note">Et séances en visio</p>
-          </div>
-
-          <div class="contact-card">
-            <h3>Instagram</h3>
-            <p>
-              <a
-                href="https://instagram.com/liviabarasz.coach"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="contact-link"
-              >
-                @liviabarasz.coach
-              </a>
-            </p>
-            <p class="contact-note">Actualités &amp; partages</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Livia Barasz — Coaching transformationnel &amp; Constellations familiales et systémiques.</p>
-      <a href="#top">Haut de page</a>
-    </div>
-  </footer>
-
-  <!-- Bouton WhatsApp -->
-  <a
-    id="whatsapp-btn"
-    class="whatsapp-float"
-    href="#"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Contact WhatsApp"
-  >
-    Contact WhatsApp
-  </a>
-
-  <script src="script.js"></script>
-</body>
-</html>
+            <strong>En duo (couples, parent-enfant, partenaires) :</strong> un espace tiers pour apaiser les tensions relationnelles, clarifier les besoins de chacun et retrouver une circulation plus juste
