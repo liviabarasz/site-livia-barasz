@@ -21,7 +21,49 @@ if (window.Cal && window.Cal.ns && window.Cal.ns.seance) {
     calLink: "livia-barasz",
     layout: "month_view"
   });
+document.addEventListener("DOMContentLoaded", () => {
+  const burgerBtn = document.querySelector(".nav-burger");
+  const navList = document.getElementById("nav-menu-list");
 
+  if (!burgerBtn || !navList) return;
+
+  function setMenuState(isOpen) {
+    burgerBtn.setAttribute("aria-expanded", String(isOpen));
+    burgerBtn.setAttribute(
+      "aria-label",
+      isOpen ? "Fermer le menu" : "Ouvrir le menu"
+    );
+    navList.classList.toggle("is-open", isOpen);
+  }
+
+  burgerBtn.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const isCurrentlyOpen = burgerBtn.getAttribute("aria-expanded") === "true";
+    setMenuState(!isCurrentlyOpen);
+  });
+
+  // Fermer le menu après clic sur un lien
+  navList.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenuState(false));
+  });
+
+  // Fermer si clic en dehors du menu
+  document.addEventListener("click", (event) => {
+    if (
+      !navList.contains(event.target) &&
+      !burgerBtn.contains(event.target)
+    ) {
+      setMenuState(false);
+    }
+  });
+
+  // Fermer avec la touche Échap
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      setMenuState(false);
+    }
+  });
+});
   window.Cal.ns.seance("ui", {
     styles: { branding: { brandColor: "#4c787b" } },
     hideEventTypeDetails: false,
