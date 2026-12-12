@@ -8,7 +8,8 @@
   --eau-profonde: #4c787b;      /* Boutons & repères principaux */
   --eau-foncee: #385a5d;        /* Survol bouton */
   --bleu-encadre: #365c60;      /* Encadré bleu plus soutenu pour contraste */
-  --titre-doux: #445a5d;        /* Couleur des titres adoucie */
+  --titre-doux: #445a5d;        /* Couleur des titres d'origine */
+  --titre-accent-flyer: #138490; /* Bleu du flyer pour menu, aquarelle, Être/Vivre/S'épanouir et Contact */
   --texte-principal: #2b3334;   /* Texte lisible & doux */
   --texte-secondaire: #526163;  /* Texte secondaire */
   --blanc-casse: #fbf9f6;       /* Surlignage texte sur image */
@@ -85,7 +86,7 @@ section[id] {
   font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
-  color: var(--titre-doux);
+  color: var(--titre-accent-flyer);
 }
 
 .nav-list {
@@ -214,7 +215,7 @@ section[id] {
   line-height: 1.65;
   letter-spacing: -0.01em;
   margin: 0 0 1.4rem;
-  color: var(--titre-doux);
+  color: var(--titre-accent-flyer);
 }
 
 .text-highlight {
@@ -256,7 +257,7 @@ section[id] {
   font-family: var(--font-title);
   font-size: 1.55rem;
   font-weight: 600;
-  color: var(--eau-profonde);
+  color: var(--titre-accent-flyer);
   margin-bottom: 0.35rem;
 }
 
@@ -264,7 +265,7 @@ section[id] {
   font-family: var(--font-title);
   font-size: 1.35rem;
   font-weight: 600;
-  color: var(--eau-profonde);
+  color: var(--titre-accent-flyer);
   margin: 0 0 0.6rem;
 }
 
@@ -672,7 +673,7 @@ p:last-child {
   font-family: var(--font-title);
   font-size: 1.05rem;
   font-weight: 600;
-  color: var(--eau-profonde);
+  color: var(--titre-accent-flyer);
   margin: 0 0 0.5rem;
 }
 
