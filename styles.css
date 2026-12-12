@@ -777,3 +777,63 @@ p:last-child {
     text-align: center;
   }
 }
+
+/* 2 façons de participer (groupes de constellations) */
+.participation-modes {
+  margin: 1.75rem 0 2.25rem;
+}
+
+.participation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  text-align: left;
+}
+
+.participation-card {
+  background-color: var(--sable-fond);
+  border: 1px solid rgba(76, 120, 123, 0.22);
+  border-radius: 14px;
+  padding: 1.2rem 1.35rem;
+}
+
+.participation-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.participation-card h3 {
+  font-family: var(--font-title);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--titre-accent-flyer);
+  margin: 0;
+  line-height: 1.35;
+}
+
+.participation-price {
+  flex-shrink: 0;
+  font-family: var(--font-title);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--eau-profonde);
+  background-color: var(--eau-claire);
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+}
+
+.participation-card p {
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+  margin: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 680px) {
+  .participation-grid {
+    grid-template-columns: 1fr;
+  }
+}
